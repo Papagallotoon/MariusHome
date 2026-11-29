@@ -293,16 +293,17 @@
     "solo-top-lampes-de-chevet-deco-2026-B0DLHBL5BD",
     "solo-top-machines-a-laver-connectees-2026-B0DG355FFT",
     "solo-top-miroirs-deco-mural-2026-B01I58U0KI",
-    "solo-top-paniers-rangement-deco-2026-B094Q5S8SS"
+    "solo-top-paniers-rangement-deco-2026-B094Q5S8SS",
+    "solo-top-parures-de-lit-deco-2026-B07KP8563B"
   ],
-  "lastRunAt": "2026-11-29T12:02:36.549Z",
+  "lastRunAt": "2026-11-29T17:08:22.373Z",
   "dailyCounts": {
     "date": "2026-11-29",
     "requete": 0,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
-    "solo": 2
+    "solo": 3
   },
-  "soloIndex": 140
+  "soloIndex": 141
 }
