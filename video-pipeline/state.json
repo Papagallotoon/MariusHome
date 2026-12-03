@@ -304,16 +304,17 @@
     "solo-top-tapis-deco-tendance-2026-B09441XQ77",
     "solo-top-vases-deco-tendance-2026-B0D1YN5T87",
     "solo-meilleures-bougies-parfumees-2026-B084459N12",
-    "solo-meilleures-guirlandes-lumineuses-2026-B0B5SWGCVP"
+    "solo-meilleures-guirlandes-lumineuses-2026-B0B5SWGCVP",
+    "solo-meilleurs-cadres-photo-affiches-2026-B0GFVWY3G3"
   ],
-  "lastRunAt": "2026-12-02T13:12:02.175Z",
+  "lastRunAt": "2026-12-03T04:27:32.010Z",
   "dailyCounts": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "requete": 0,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
-    "solo": 3
+    "solo": 1
   },
-  "soloIndex": 151
+  "soloIndex": 152
 }
