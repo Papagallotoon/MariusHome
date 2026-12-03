@@ -306,16 +306,17 @@
     "solo-meilleures-bougies-parfumees-2026-B084459N12",
     "solo-meilleures-guirlandes-lumineuses-2026-B0B5SWGCVP",
     "solo-meilleurs-cadres-photo-affiches-2026-B0GFVWY3G3",
-    "solo-top-aspirateurs-sans-fil-2026-B0GX9ZFRBW"
+    "solo-top-aspirateurs-sans-fil-2026-B0GX9ZFRBW",
+    "solo-top-coussins-deco-tendance-2026-B0FLDBG29T"
   ],
-  "lastRunAt": "2026-12-03T10:35:19.619Z",
+  "lastRunAt": "2026-12-03T17:25:25.732Z",
   "dailyCounts": {
     "date": "2026-12-03",
     "requete": 0,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
-    "solo": 2
+    "solo": 3
   },
-  "soloIndex": 153
+  "soloIndex": 154
 }
