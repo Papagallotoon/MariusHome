@@ -317,16 +317,17 @@
     "solo-top-paniers-rangement-deco-2026-B07HC752CW",
     "solo-top-parures-de-lit-deco-2026-B0CW9R82RK",
     "solo-top-plaids-couvertures-deco-2026-B0CG5JTSRS",
-    "solo-top-plantes-artificielles-deco-2026-B0DHRQ88C4"
+    "solo-top-plantes-artificielles-deco-2026-B0DHRQ88C4",
+    "solo-top-rideaux-deco-tendance-2026-B0DNFDNWL1"
   ],
-  "lastRunAt": "2026-12-06T17:26:39.934Z",
+  "lastRunAt": "2026-12-06T22:26:49.343Z",
   "dailyCounts": {
     "date": "2026-12-06",
     "requete": 0,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
-    "solo": 2
+    "solo": 3
   },
-  "soloIndex": 164
+  "soloIndex": 165
 }
