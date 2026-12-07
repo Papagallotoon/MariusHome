@@ -1703,5 +1703,603 @@
    "guirlande led wifi",
    "deco lumineuse"
   ]
+ },
+ {
+  "slug": "req-noel-guirlande-sapin-poser",
+  "source": "meilleures-guirlandes-lumineuses-2026",
+  "pick": "Fairy Lights",
+  "title": "Guirlande sur le sapin : la bonne façon de la poser",
+  "hook": "Ta guirlande fait des paquets sur le sapin ?",
+  "tips": [
+   [
+    "Pose les lumières en premier, avant les boules et les décorations.",
+    "Les lumières d'abord"
+   ],
+   [
+    "Pars du tronc et va vers le bout des branches, en montant petit à petit.",
+    "Du tronc vers l'extérieur"
+   ],
+   [
+    "Recule de deux pas pour repérer les trous de lumière avant de finir.",
+    "Recule pour vérifier"
+   ]
+  ],
+  "keywords": [
+   "guirlande sapin",
+   "poser guirlande sapin",
+   "deco sapin noel"
+  ]
+ },
+ {
+  "slug": "req-noel-salon-cosy",
+  "source": "top-plaids-couvertures-deco-2026",
+  "pick": "Sherpa",
+  "title": "Salon de Noël cosy : 3 astuces faciles",
+  "hook": "Un salon qui sent bon Noël en dix minutes ?",
+  "tips": [
+   [
+    "Un plaid tout doux posé sur le canapé, c'est le cocooning immédiat.",
+    "Un plaid tout doux"
+   ],
+   [
+    "Change deux ou trois housses de coussin pour des couleurs de fête.",
+    "Coussins de fête"
+   ],
+   [
+    "Éteins le plafonnier et allume des petites lumières chaudes.",
+    "Lumière tamisée"
+   ]
+  ],
+  "keywords": [
+   "salon noel cosy",
+   "deco noel salon",
+   "ambiance cocooning"
+  ]
+ },
+ {
+  "slug": "req-noel-bougie-odeurs",
+  "source": "meilleures-bougies-parfumees-2026",
+  "pick": "Fireside",
+  "title": "Bougie de Noël : quelles odeurs pour les fêtes ?",
+  "hook": "Quelle odeur pour une vraie ambiance de Noël ?",
+  "tips": [
+   [
+    "Les notes épicées comme la cannelle ou l'orange rappellent tout de suite les fêtes.",
+    "Cannelle et orange"
+   ],
+   [
+    "Les parfums boisés ou de feu de bois donnent une ambiance chalet.",
+    "Ambiance feu de bois"
+   ],
+   [
+    "Et comme toute bougie, ne la laisse jamais allumée sans surveillance.",
+    "Jamais sans surveillance"
+   ]
+  ],
+  "keywords": [
+   "bougie noel",
+   "bougie parfumee noel",
+   "odeur noel maison"
+  ]
+ },
+ {
+  "slug": "req-noel-table-fetes",
+  "source": "top-vases-deco-tendance-2026",
+  "pick": "Verre Fumé",
+  "title": "Table de Noël : la déco simple et chic",
+  "hook": "Une belle table de fête sans te ruiner ?",
+  "tips": [
+   [
+    "Quelques branches de sapin dans un vase en verre, c'est simple et très élégant.",
+    "Branches de sapin"
+   ],
+   [
+    "Ajoute des photophores ou des bougies à différentes hauteurs.",
+    "Jeux de hauteurs"
+   ],
+   [
+    "Garde les décorations basses au centre pour que tout le monde se voie.",
+    "Déco basse au centre"
+   ]
+  ],
+  "keywords": [
+   "table de noel",
+   "deco table noel",
+   "centre de table noel"
+  ]
+ },
+ {
+  "slug": "req-noel-fenetre-rideau-lumineux",
+  "source": "meilleures-guirlandes-lumineuses-2026",
+  "pick": "Rideau Lumineux",
+  "title": "Fenêtre de Noël : le rideau lumineux qui se voit de la rue",
+  "hook": "Une fenêtre qui brille pour Noël ?",
+  "tips": [
+   [
+    "Un rideau lumineux derrière la vitre se voit de dehors comme de dedans.",
+    "Visible de la rue"
+   ],
+   [
+    "Accroche-le sur la tringle ou avec des crochets adhésifs.",
+    "Sur la tringle"
+   ],
+   [
+    "Choisis un blanc chaud pour une ambiance douce, ou un mode scintillant pour la fête.",
+    "Blanc chaud ou scintillant"
+   ]
+  ],
+  "keywords": [
+   "rideau lumineux noel",
+   "deco fenetre noel",
+   "guirlande fenetre"
+  ]
+ },
+ {
+  "slug": "req-noel-cadeau-deco-petit-prix",
+  "source": "best-sellers-deco-amazon-2026",
+  "pick": "Plaid Couverture Polaire",
+  "title": "Cadeau déco petit prix : 3 idées qui font plaisir",
+  "hook": "Un cadeau déco qui fait plaisir sans exploser le budget ?",
+  "tips": [
+   [
+    "Un plaid tout doux, le cadeau cocooning qui sert tout l'hiver.",
+    "Un plaid doux"
+   ],
+   [
+    "Une bougie parfumée, toujours appréciée quand on choisit une odeur légère.",
+    "Une bougie parfumée"
+   ],
+   [
+    "Des housses de coussin en velours pour changer un canapé en deux secondes.",
+    "Housses en velours"
+   ]
+  ],
+  "keywords": [
+   "idee cadeau deco",
+   "cadeau noel pas cher",
+   "cadeau deco maison"
+  ]
+ },
+ {
+  "slug": "req-noel-offrir-diffuseur",
+  "source": "top-diffuseurs-parfum-deco-2026",
+  "pick": "Simpeak",
+  "title": "Offrir un diffuseur d'huiles essentielles : bonne idée ?",
+  "hook": "Un diffuseur sous le sapin, bonne idée ?",
+  "tips": [
+   [
+    "Il parfume la pièce et fait souvent veilleuse avec sa petite lumière.",
+    "Parfum et lumière"
+   ],
+   [
+    "Choisis la taille du réservoir selon la pièce et le temps d'utilisation.",
+    "Bonne taille de réservoir"
+   ],
+   [
+    "Certaines huiles sont déconseillées aux femmes enceintes, aux jeunes enfants et aux animaux.",
+    "Attention aux huiles"
+   ]
+  ],
+  "keywords": [
+   "diffuseur huiles essentielles cadeau",
+   "idee cadeau noel",
+   "diffuseur"
+  ]
+ },
+ {
+  "slug": "req-noel-guirlande-boules-coton",
+  "source": "meilleures-guirlandes-lumineuses-2026",
+  "pick": "Cotton Ball",
+  "title": "Guirlande boules coton : la déco de Noël toute douce",
+  "hook": "Une guirlande qui fait cocon pour les fêtes ?",
+  "tips": [
+   [
+    "Les boules en coton diffusent une lumière douce, sans éblouir.",
+    "Lumière douce"
+   ],
+   [
+    "Pose-la sur une étagère, une tête de lit ou autour d'un miroir.",
+    "Étagère ou tête de lit"
+   ],
+   [
+    "Elle reste jolie après les fêtes, pas besoin de la ranger en janvier.",
+    "Toute l'année"
+   ]
+  ],
+  "keywords": [
+   "guirlande boule coton",
+   "deco noel douce",
+   "guirlande lumineuse"
+  ]
+ },
+ {
+  "slug": "req-noel-entree-invites",
+  "source": "best-sellers-deco-amazon-2026",
+  "pick": "Miroir Mural Rond Doré",
+  "title": "Entrée de Noël : accueillir tes invités avec style",
+  "hook": "La première chose que voient tes invités, c'est l'entrée !",
+  "tips": [
+   [
+    "Un miroir doré reflète la lumière et donne tout de suite un air de fête.",
+    "Miroir doré"
+   ],
+   [
+    "Ajoute une petite guirlande ou des branches de sapin sur le meuble d'entrée.",
+    "Une touche de sapin"
+   ],
+   [
+    "Prévois un panier pour les bonnets et les écharpes des invités.",
+    "Un panier pratique"
+   ]
+  ],
+  "keywords": [
+   "deco entree noel",
+   "accueil invites noel",
+   "miroir dore"
+  ]
+ },
+ {
+  "slug": "req-noel-lanterne",
+  "source": "ambiance-boheme-deco-2026",
+  "pick": "Romadedi",
+  "title": "Lanterne de Noël : la déco qui réchauffe",
+  "hook": "Une seule lanterne peut changer toute l'ambiance ?",
+  "tips": [
+   [
+    "Mets une bougie LED à l'intérieur : même effet, sans risque.",
+    "Bougie LED"
+   ],
+   [
+    "Entoure-la de pommes de pin ou de petites branches de sapin.",
+    "Pommes de pin autour"
+   ],
+   [
+    "Elle fait aussi son effet devant la porte d'entrée.",
+    "Devant la porte"
+   ]
+  ],
+  "keywords": [
+   "lanterne noel",
+   "deco noel bois",
+   "lanterne bougie"
+  ]
+ },
+ {
+  "slug": "req-noel-chic-haut-de-gamme",
+  "source": "top-deco-luxe-maison-2026",
+  "pick": "M&SENSE",
+  "title": "Noël chic : 3 détails qui font haut de gamme",
+  "hook": "Un Noël qui a l'air luxueux sans tout changer ?",
+  "tips": [
+   [
+    "Limite-toi à deux ou trois couleurs, par exemple doré, blanc et vert.",
+    "Deux ou trois couleurs"
+   ],
+   [
+    "Une grande bougie à plusieurs mèches fait l'effet d'un objet de décoration.",
+    "Grande bougie"
+   ],
+   [
+    "Mise sur les matières : verre, velours, laine.",
+    "Verre, velours, laine"
+   ]
+  ],
+  "keywords": [
+   "noel chic",
+   "deco noel luxe",
+   "deco noel elegante"
+  ]
+ },
+ {
+  "slug": "req-noel-chambre-amis",
+  "source": "top-parures-de-lit-deco-2026",
+  "pick": "Utopia",
+  "title": "Chambre d'amis pour les fêtes : prête en 10 minutes",
+  "hook": "De la famille dort chez toi pour Noël ?",
+  "tips": [
+   [
+    "Une parure de lit propre et assortie, c'est déjà un vrai accueil.",
+    "Linge de lit frais"
+   ],
+   [
+    "Pose un plaid au pied du lit pour les nuits froides.",
+    "Un plaid en plus"
+   ],
+   [
+    "Une lampe de chevet et une petite place pour poser leurs affaires.",
+    "Lampe et rangement"
+   ]
+  ],
+  "keywords": [
+   "chambre d'amis",
+   "recevoir pour noel",
+   "parure de lit"
+  ]
+ },
+ {
+  "slug": "req-noel-housses-coussins",
+  "source": "top-coussins-deco-tendance-2026",
+  "pick": "Velours - MIUL",
+  "title": "Coussins de Noël : change juste les housses",
+  "hook": "Ton canapé en mode Noël en deux minutes ?",
+  "tips": [
+   [
+    "Change seulement les housses, tu gardes tes coussins.",
+    "Juste les housses"
+   ],
+   [
+    "Le velours vert sapin ou bordeaux, c'est l'esprit des fêtes sans motif de Noël.",
+    "Vert sapin, bordeaux"
+   ],
+   [
+    "Après les fêtes, tu remets tes housses habituelles.",
+    "Facile à changer"
+   ]
+  ],
+  "keywords": [
+   "coussin noel",
+   "housse coussin velours",
+   "deco canape noel"
+  ]
+ },
+ {
+  "slug": "req-noel-cadeau-cadre-photo",
+  "source": "meilleurs-cadres-photo-affiches-2026",
+  "pick": "Hovsta",
+  "title": "Cadeau de Noël perso : le cadre photo",
+  "hook": "Un cadeau qui touche vraiment, sans dépenser beaucoup ?",
+  "tips": [
+   [
+    "Choisis une photo d'un bon souvenir partagé avec la personne.",
+    "Un vrai souvenir"
+   ],
+   [
+    "Fais-la imprimer au bon format avant de l'encadrer.",
+    "Le bon format"
+   ],
+   [
+    "Un cadre en bois naturel va avec presque toutes les déco.",
+    "Bois naturel"
+   ]
+  ],
+  "keywords": [
+   "cadeau cadre photo",
+   "cadeau noel personnalise",
+   "cadre photo"
+  ]
+ },
+ {
+  "slug": "req-noel-rampe-escalier",
+  "source": "meilleures-guirlandes-lumineuses-2026",
+  "pick": "Twinkly",
+  "title": "Escalier de Noël : la déco tendance de 2026",
+  "hook": "Et si cette année, Noël montait dans l'escalier ?",
+  "tips": [
+   [
+    "Enroule une guirlande de sapin artificiel autour de la rampe.",
+    "Guirlande sur la rampe"
+   ],
+   [
+    "Ajoute des lumières pour un effet magique le soir.",
+    "Des lumières en plus"
+   ],
+   [
+    "Garde la main courante dégagée pour pouvoir t'y tenir.",
+    "Main courante libre"
+   ]
+  ],
+  "keywords": [
+   "deco escalier noel",
+   "rampe escalier noel",
+   "tendance noel 2026"
+  ]
+ },
+ {
+  "slug": "req-rideaux-thermiques",
+  "source": "top-rideaux-deco-tendance-2026",
+  "pick": "Deconovo",
+  "title": "Rideaux thermiques : ils gardent vraiment la chaleur ?",
+  "hook": "Des rideaux qui t'aident à avoir moins froid ?",
+  "tips": [
+   [
+    "Des rideaux épais limitent la sensation de froid qui vient des fenêtres.",
+    "Moins de froid des vitres"
+   ],
+   [
+    "Ils sont plus efficaces s'ils descendent jusqu'au sol.",
+    "Jusqu'au sol"
+   ],
+   [
+    "Ouvre-les quand il y a du soleil, ferme-les dès qu'il fait nuit.",
+    "Soleil le jour, fermés le soir"
+   ]
+  ],
+  "keywords": [
+   "rideau thermique",
+   "rideau occultant thermique",
+   "isoler fenetre"
+  ]
+ },
+ {
+  "slug": "req-sol-froid-tapis",
+  "source": "top-tapis-deco-tendance-2026",
+  "pick": "Moelleux",
+  "title": "Sol froid en hiver : le tapis qui change tout",
+  "hook": "Les pieds gelés sur le carrelage ?",
+  "tips": [
+   [
+    "Un tapis épais coupe la sensation de sol froid.",
+    "Fini le sol froid"
+   ],
+   [
+    "Place-le là où tu marches pieds nus : devant le canapé ou au bord du lit.",
+    "Là où tu marches"
+   ],
+   [
+    "Les poils moelleux apportent tout de suite une ambiance cocooning.",
+    "Effet cocooning"
+   ]
+  ],
+  "keywords": [
+   "tapis hiver",
+   "sol froid",
+   "tapis moelleux"
+  ]
+ },
+ {
+  "slug": "req-salon-sombre-hiver",
+  "source": "top-lampes-de-chevet-deco-2026",
+  "pick": "Edishine",
+  "title": "Salon sombre en hiver : 3 astuces lumière",
+  "hook": "Ton salon est tout gris dès 17 h ?",
+  "tips": [
+   [
+    "Multiplie les petites sources de lumière au lieu d'un seul plafonnier.",
+    "Plusieurs lampes"
+   ],
+   [
+    "Choisis des ampoules blanc chaud pour une lumière douce.",
+    "Blanc chaud"
+   ],
+   [
+    "Un miroir face à la fenêtre renvoie la lumière du jour.",
+    "Un miroir face à la fenêtre"
+   ]
+  ],
+  "keywords": [
+   "salon sombre",
+   "eclairage salon",
+   "lampe deco"
+  ]
+ },
+ {
+  "slug": "req-chambre-cocooning-hiver",
+  "source": "top-plaids-couvertures-deco-2026",
+  "pick": "Gaufré",
+  "title": "Chambre cocooning pour l'hiver : par quoi commencer ?",
+  "hook": "Une chambre où tu as envie de rester au chaud ?",
+  "tips": [
+   [
+    "Superpose les textiles : plaid, couverture, coussins.",
+    "Superpose les textiles"
+   ],
+   [
+    "Une lampe de chevet à lumière chaude plutôt que le plafonnier.",
+    "Lumière chaude"
+   ],
+   [
+    "Un tapis au bord du lit, pour ne pas poser les pieds sur le sol froid.",
+    "Tapis au bord du lit"
+   ]
+  ],
+  "keywords": [
+   "chambre cocooning",
+   "deco chambre hiver",
+   "plaid"
+  ]
+ },
+ {
+  "slug": "req-plantes-artificielles-poussiere",
+  "source": "top-plantes-artificielles-deco-2026",
+  "pick": "Monstera",
+  "title": "Plante artificielle : comment la dépoussiérer ?",
+  "hook": "Ta plante artificielle est toute grise de poussière ?",
+  "tips": [
+   [
+    "Passe un chiffon microfibre légèrement humide sur chaque feuille.",
+    "Chiffon microfibre"
+   ],
+   [
+    "Un sèche-cheveux à air froid enlève la poussière entre les feuilles.",
+    "Sèche-cheveux à froid"
+   ],
+   [
+    "Fais-le régulièrement : elle gardera son air naturel.",
+    "Régulièrement"
+   ]
+  ],
+  "keywords": [
+   "nettoyer plante artificielle",
+   "plante artificielle",
+   "depoussierer"
+  ]
+ },
+ {
+  "slug": "req-bougie-trou-milieu",
+  "source": "meilleures-bougies-parfumees-2026",
+  "pick": "Yankee",
+  "title": "Bougie qui creuse un trou au milieu : comment l'éviter ?",
+  "hook": "Ta bougie fait un tunnel et gaspille la cire ?",
+  "tips": [
+   [
+    "À la première utilisation, laisse-la brûler jusqu'à ce que toute la surface ait fondu.",
+    "Première fois : tout fondre"
+   ],
+   [
+    "Coupe la mèche à environ cinq millimètres avant de la rallumer.",
+    "Mèche à 5 mm"
+   ],
+   [
+    "Et toujours sous surveillance, loin des courants d'air.",
+    "Sous surveillance"
+   ]
+  ],
+  "keywords": [
+   "bougie tunnel",
+   "bougie trou milieu",
+   "bougie parfumee"
+  ]
+ },
+ {
+  "slug": "req-panier-ranger-plaids",
+  "source": "top-paniers-rangement-deco-2026",
+  "pick": "Jonc de Mer",
+  "title": "Ranger les plaids joliment : le panier",
+  "hook": "Les plaids qui traînent partout sur le canapé ?",
+  "tips": [
+   [
+    "Un grand panier à côté du canapé, et tous les plaids sont à portée de main.",
+    "Un panier près du canapé"
+   ],
+   [
+    "Roule-les plutôt que de les plier, c'est plus joli et ça prend moins de place.",
+    "Roule-les"
+   ],
+   [
+    "Le jonc de mer ou le coton tressé vont avec presque tous les styles.",
+    "Matières naturelles"
+   ]
+  ],
+  "keywords": [
+   "ranger plaid",
+   "panier rangement salon",
+   "panier jonc de mer"
+  ]
+ },
+ {
+  "slug": "req-coussins-bouclette",
+  "source": "top-coussins-deco-tendance-2026",
+  "pick": "Bouclette",
+  "title": "Coussins bouclette : la tendance douce de l'hiver",
+  "hook": "Tu as vu partout ces coussins tout bouclés ?",
+  "tips": [
+   [
+    "La bouclette apporte du relief et une sensation de douceur.",
+    "Relief et douceur"
+   ],
+   [
+    "En blanc cassé ou en beige, elle va avec presque tout.",
+    "Blanc cassé ou beige"
+   ],
+   [
+    "Mélange-la avec du lin ou du velours pour un canapé plus riche.",
+    "Mélange les matières"
+   ]
+  ],
+  "keywords": [
+   "coussin bouclette",
+   "tendance deco hiver",
+   "housse coussin"
+  ]
  }
 ]
