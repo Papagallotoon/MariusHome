@@ -319,11 +319,12 @@
     "solo-top-plaids-couvertures-deco-2026-B0CG5JTSRS",
     "solo-top-plantes-artificielles-deco-2026-B0DHRQ88C4",
     "solo-top-rideaux-deco-tendance-2026-B0DNFDNWL1",
-    "req-noel-guirlande-sapin-poser"
+    "req-noel-guirlande-sapin-poser",
+    "req-noel-bougie-odeurs"
   ],
-  "lastRunAt": "2026-12-07T22:06:59.333Z",
+  "lastRunAt": "2026-12-08T04:32:28.451Z",
   "dailyCounts": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "requete": 1,
     "livre": 0,
     "comparatif": 0,
