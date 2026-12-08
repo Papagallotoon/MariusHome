@@ -321,12 +321,13 @@
     "solo-top-rideaux-deco-tendance-2026-B0DNFDNWL1",
     "req-noel-guirlande-sapin-poser",
     "req-noel-bougie-odeurs",
-    "req-noel-table-fetes"
+    "req-noel-table-fetes",
+    "req-noel-cadeau-deco-petit-prix"
   ],
-  "lastRunAt": "2026-12-08T16:06:49.106Z",
+  "lastRunAt": "2026-12-08T20:48:01.018Z",
   "dailyCounts": {
     "date": "2026-12-08",
-    "requete": 2,
+    "requete": 3,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
