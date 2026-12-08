@@ -320,12 +320,13 @@
     "solo-top-plantes-artificielles-deco-2026-B0DHRQ88C4",
     "solo-top-rideaux-deco-tendance-2026-B0DNFDNWL1",
     "req-noel-guirlande-sapin-poser",
-    "req-noel-bougie-odeurs"
+    "req-noel-bougie-odeurs",
+    "req-noel-table-fetes"
   ],
-  "lastRunAt": "2026-12-08T04:32:28.451Z",
+  "lastRunAt": "2026-12-08T16:06:49.106Z",
   "dailyCounts": {
     "date": "2026-12-08",
-    "requete": 1,
+    "requete": 2,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
