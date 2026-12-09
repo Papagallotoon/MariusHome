@@ -323,12 +323,13 @@
     "req-noel-bougie-odeurs",
     "req-noel-table-fetes",
     "req-noel-cadeau-deco-petit-prix",
-    "req-noel-salon-cosy"
+    "req-noel-salon-cosy",
+    "req-noel-offrir-diffuseur"
   ],
-  "lastRunAt": "2026-12-09T01:23:25.585Z",
+  "lastRunAt": "2026-12-09T18:35:05.057Z",
   "dailyCounts": {
     "date": "2026-12-09",
-    "requete": 1,
+    "requete": 2,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
