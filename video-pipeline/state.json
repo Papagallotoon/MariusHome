@@ -325,12 +325,13 @@
     "req-noel-cadeau-deco-petit-prix",
     "req-noel-salon-cosy",
     "req-noel-offrir-diffuseur",
-    "req-noel-lanterne"
+    "req-noel-lanterne",
+    "req-noel-fenetre-rideau-lumineux"
   ],
-  "lastRunAt": "2026-12-09T23:41:16.374Z",
+  "lastRunAt": "2026-12-10T05:52:17.664Z",
   "dailyCounts": {
-    "date": "2026-12-09",
-    "requete": 3,
+    "date": "2026-12-10",
+    "requete": 1,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
