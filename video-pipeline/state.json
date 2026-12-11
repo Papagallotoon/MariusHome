@@ -327,12 +327,13 @@
     "req-noel-offrir-diffuseur",
     "req-noel-lanterne",
     "req-noel-fenetre-rideau-lumineux",
-    "req-noel-chic-haut-de-gamme"
+    "req-noel-chic-haut-de-gamme",
+    "req-noel-chambre-amis"
   ],
-  "lastRunAt": "2026-12-10T20:25:24.220Z",
+  "lastRunAt": "2026-12-11T01:54:34.445Z",
   "dailyCounts": {
-    "date": "2026-12-10",
-    "requete": 2,
+    "date": "2026-12-11",
+    "requete": 1,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
