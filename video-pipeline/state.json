@@ -330,12 +330,13 @@
     "req-noel-chic-haut-de-gamme",
     "req-noel-chambre-amis",
     "req-noel-entree-invites",
-    "req-noel-housses-coussins"
+    "req-noel-housses-coussins",
+    "req-noel-cadeau-cadre-photo"
   ],
-  "lastRunAt": "2026-12-11T21:33:19.306Z",
+  "lastRunAt": "2026-12-12T01:50:36.787Z",
   "dailyCounts": {
-    "date": "2026-12-11",
-    "requete": 3,
+    "date": "2026-12-12",
+    "requete": 1,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
