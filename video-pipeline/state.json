@@ -332,12 +332,13 @@
     "req-noel-entree-invites",
     "req-noel-housses-coussins",
     "req-noel-cadeau-cadre-photo",
-    "req-rideaux-thermiques"
+    "req-rideaux-thermiques",
+    "req-noel-guirlande-boules-coton"
   ],
-  "lastRunAt": "2026-12-12T07:48:29.637Z",
+  "lastRunAt": "2026-12-12T20:16:47.288Z",
   "dailyCounts": {
     "date": "2026-12-12",
-    "requete": 2,
+    "requete": 3,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
