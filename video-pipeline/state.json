@@ -331,12 +331,13 @@
     "req-noel-chambre-amis",
     "req-noel-entree-invites",
     "req-noel-housses-coussins",
-    "req-noel-cadeau-cadre-photo"
+    "req-noel-cadeau-cadre-photo",
+    "req-rideaux-thermiques"
   ],
-  "lastRunAt": "2026-12-12T01:50:36.787Z",
+  "lastRunAt": "2026-12-12T07:48:29.637Z",
   "dailyCounts": {
     "date": "2026-12-12",
-    "requete": 1,
+    "requete": 2,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
