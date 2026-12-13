@@ -334,12 +334,13 @@
     "req-noel-cadeau-cadre-photo",
     "req-rideaux-thermiques",
     "req-noel-guirlande-boules-coton",
-    "req-sol-froid-tapis"
+    "req-sol-froid-tapis",
+    "req-salon-sombre-hiver"
   ],
-  "lastRunAt": "2026-12-13T00:29:21.211Z",
+  "lastRunAt": "2026-12-13T06:01:58.252Z",
   "dailyCounts": {
     "date": "2026-12-13",
-    "requete": 1,
+    "requete": 2,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
