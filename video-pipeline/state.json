@@ -338,12 +338,13 @@
     "req-salon-sombre-hiver",
     "req-chambre-cocooning-hiver",
     "req-plantes-artificielles-poussiere",
-    "req-bougie-trou-milieu"
+    "req-bougie-trou-milieu",
+    "req-noel-blanc-givre"
   ],
-  "lastRunAt": "2026-12-14T05:49:33.449Z",
+  "lastRunAt": "2026-12-14T21:49:28.469Z",
   "dailyCounts": {
     "date": "2026-12-14",
-    "requete": 2,
+    "requete": 3,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
