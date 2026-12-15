@@ -339,12 +339,13 @@
     "req-chambre-cocooning-hiver",
     "req-plantes-artificielles-poussiere",
     "req-bougie-trou-milieu",
-    "req-noel-blanc-givre"
+    "req-noel-blanc-givre",
+    "req-noel-sans-rouge-or"
   ],
-  "lastRunAt": "2026-12-14T21:49:28.469Z",
+  "lastRunAt": "2026-12-15T05:34:08.453Z",
   "dailyCounts": {
-    "date": "2026-12-14",
-    "requete": 3,
+    "date": "2026-12-15",
+    "requete": 1,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
