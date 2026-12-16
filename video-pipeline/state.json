@@ -342,12 +342,13 @@
     "req-noel-blanc-givre",
     "req-noel-sans-rouge-or",
     "req-noel-cadeau-emmenagement",
-    "req-noel-cadeau-lampe"
+    "req-noel-cadeau-lampe",
+    "req-noel-cadeau-affiches"
   ],
-  "lastRunAt": "2026-12-15T12:08:21.619Z",
+  "lastRunAt": "2026-12-16T00:51:02.436Z",
   "dailyCounts": {
-    "date": "2026-12-15",
-    "requete": 3,
+    "date": "2026-12-16",
+    "requete": 1,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
