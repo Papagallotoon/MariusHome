@@ -343,12 +343,13 @@
     "req-noel-sans-rouge-or",
     "req-noel-cadeau-emmenagement",
     "req-noel-cadeau-lampe",
-    "req-noel-cadeau-affiches"
+    "req-noel-cadeau-affiches",
+    "req-noel-pere-noel-secret"
   ],
-  "lastRunAt": "2026-12-16T00:51:02.436Z",
+  "lastRunAt": "2026-12-16T03:54:16.378Z",
   "dailyCounts": {
     "date": "2026-12-16",
-    "requete": 1,
+    "requete": 2,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
