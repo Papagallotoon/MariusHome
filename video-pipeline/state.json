@@ -349,12 +349,13 @@
     "solo-top-robots-aspirateurs-laveurs-2026-B0GQT9CQ17",
     "req-noel-centre-de-table",
     "req-noel-chambre-enfant",
-    "req-noel-salle-de-bain"
+    "req-noel-salle-de-bain",
+    "req-panier-ranger-plaids"
   ],
-  "lastRunAt": "2026-12-17T11:20:52.021Z",
+  "lastRunAt": "2026-12-17T15:19:46.169Z",
   "dailyCounts": {
     "date": "2026-12-17",
-    "requete": 1,
+    "requete": 2,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
