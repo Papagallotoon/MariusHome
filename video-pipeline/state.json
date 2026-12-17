@@ -350,12 +350,13 @@
     "req-noel-centre-de-table",
     "req-noel-chambre-enfant",
     "req-noel-salle-de-bain",
-    "req-panier-ranger-plaids"
+    "req-panier-ranger-plaids",
+    "req-coussins-bouclette"
   ],
-  "lastRunAt": "2026-12-17T15:19:46.169Z",
+  "lastRunAt": "2026-12-17T19:52:08.297Z",
   "dailyCounts": {
     "date": "2026-12-17",
-    "requete": 2,
+    "requete": 3,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
