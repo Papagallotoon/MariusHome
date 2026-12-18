@@ -352,12 +352,13 @@
     "req-noel-salle-de-bain",
     "req-panier-ranger-plaids",
     "req-coussins-bouclette",
-    "req-noel-derniere-minute-deco"
+    "req-noel-derniere-minute-deco",
+    "req-noel-bougie-cadeau-choisir"
   ],
-  "lastRunAt": "2026-12-18T10:54:07.994Z",
+  "lastRunAt": "2026-12-18T15:16:07.485Z",
   "dailyCounts": {
     "date": "2026-12-18",
-    "requete": 1,
+    "requete": 2,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
