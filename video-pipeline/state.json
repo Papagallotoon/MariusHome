@@ -355,12 +355,13 @@
     "req-noel-derniere-minute-deco",
     "req-noel-bougie-cadeau-choisir",
     "req-noel-cadeau-vase",
-    "req-noel-reveillon-lumiere"
+    "req-noel-reveillon-lumiere",
+    "req-noel-table-nature"
   ],
-  "lastRunAt": "2026-12-19T10:24:54.179Z",
+  "lastRunAt": "2026-12-19T14:31:31.649Z",
   "dailyCounts": {
     "date": "2026-12-19",
-    "requete": 1,
+    "requete": 2,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
