@@ -354,12 +354,13 @@
     "req-coussins-bouclette",
     "req-noel-derniere-minute-deco",
     "req-noel-bougie-cadeau-choisir",
-    "req-noel-cadeau-vase"
+    "req-noel-cadeau-vase",
+    "req-noel-reveillon-lumiere"
   ],
-  "lastRunAt": "2026-12-18T19:55:33.545Z",
+  "lastRunAt": "2026-12-19T10:24:54.179Z",
   "dailyCounts": {
-    "date": "2026-12-18",
-    "requete": 3,
+    "date": "2026-12-19",
+    "requete": 1,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
