@@ -359,12 +359,13 @@
     "req-noel-table-nature",
     "req-noel-cadeau-plaid",
     "req-noel-ambiance-lumiere-douce",
-    "req-noel-cadeau-miroir"
+    "req-noel-cadeau-miroir",
+    "req-noel-apres-fetes-ranger"
   ],
-  "lastRunAt": "2026-12-20T14:46:42.123Z",
+  "lastRunAt": "2026-12-20T19:27:51.989Z",
   "dailyCounts": {
     "date": "2026-12-20",
-    "requete": 2,
+    "requete": 3,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
