@@ -357,12 +357,13 @@
     "req-noel-cadeau-vase",
     "req-noel-reveillon-lumiere",
     "req-noel-table-nature",
-    "req-noel-cadeau-plaid"
+    "req-noel-cadeau-plaid",
+    "req-noel-ambiance-lumiere-douce"
   ],
-  "lastRunAt": "2026-12-19T19:13:39.413Z",
+  "lastRunAt": "2026-12-20T10:30:24.065Z",
   "dailyCounts": {
-    "date": "2026-12-19",
-    "requete": 3,
+    "date": "2026-12-20",
+    "requete": 1,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
