@@ -362,12 +362,13 @@
     "req-noel-cadeau-miroir",
     "req-noel-apres-fetes-ranger",
     "req-nouvel-an-table-or-noir",
-    "req-noel-rampe-escalier"
+    "req-noel-rampe-escalier",
+    "req-nouvel-an-resolutions-deco"
   ],
-  "lastRunAt": "2026-12-21T18:09:12.060Z",
+  "lastRunAt": "2026-12-21T22:42:46.578Z",
   "dailyCounts": {
     "date": "2026-12-21",
-    "requete": 2,
+    "requete": 3,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
