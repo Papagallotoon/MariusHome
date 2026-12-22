@@ -365,12 +365,13 @@
     "req-noel-rampe-escalier",
     "req-nouvel-an-resolutions-deco",
     "req-hiver-salon-plus-chaud",
-    "req-hiver-chambre-lumiere"
+    "req-hiver-chambre-lumiere",
+    "req-hiver-humidite-diffuseur"
   ],
-  "lastRunAt": "2026-12-22T16:07:02.458Z",
+  "lastRunAt": "2026-12-22T20:56:55.771Z",
   "dailyCounts": {
     "date": "2026-12-22",
-    "requete": 2,
+    "requete": 3,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
