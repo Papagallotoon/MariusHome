@@ -367,12 +367,13 @@
     "req-hiver-salon-plus-chaud",
     "req-hiver-chambre-lumiere",
     "req-hiver-humidite-diffuseur",
-    "req-janvier-desencombrer-salon"
+    "req-janvier-desencombrer-salon",
+    "req-hiver-lit-douillet"
   ],
-  "lastRunAt": "2026-12-23T11:56:16.971Z",
+  "lastRunAt": "2026-12-23T15:58:28.291Z",
   "dailyCounts": {
     "date": "2026-12-23",
-    "requete": 1,
+    "requete": 2,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
