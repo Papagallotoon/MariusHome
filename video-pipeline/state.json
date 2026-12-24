@@ -369,12 +369,13 @@
     "req-hiver-humidite-diffuseur",
     "req-janvier-desencombrer-salon",
     "req-hiver-lit-douillet",
-    "req-noel-sapin-petit-espace"
+    "req-noel-sapin-petit-espace",
+    "req-hiver-fenetre-froid-rideau"
   ],
-  "lastRunAt": "2026-12-23T20:50:26.239Z",
+  "lastRunAt": "2026-12-24T12:01:08.463Z",
   "dailyCounts": {
-    "date": "2026-12-23",
-    "requete": 3,
+    "date": "2026-12-24",
+    "requete": 1,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
