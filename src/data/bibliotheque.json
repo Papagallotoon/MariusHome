@@ -12,6 +12,26 @@
  },
  "livres": [
   {
+   "slug": "vision-board-2027",
+   "ratio": 0.7071,
+   "titre": "Vision Board 2027",
+   "sousTitre": "Kit bonnes résolutions & objectifs de l’année",
+   "prix": "2,99 €",
+   "pages": 13,
+   "extrait": 8,
+   "categorie": "bien-etre",
+   "intro": "Fais de 2027 l’année de tes envies : fais le bilan, choisis ton cap et crée un vision board à afficher chez toi pour garder tes objectifs sous les yeux toute l’année.",
+   "contenu": [
+    "Bilan 2026 et roue de vie à colorier",
+    "Mot de l’année et 3 grands objectifs",
+    "Objectifs par domaine et 12 objectifs mensuels",
+    "24 mots inspirants, 12 affirmations et 12 étiquettes à découper",
+    "Planche vision board, suivi des résolutions et lettre à soi-même"
+   ],
+   "gumroad": "",
+   "etsy": "https://www.etsy.com/fr/listing/4647848115"
+  },
+  {
    "slug": "trilogie-mandalas",
    "ratio": 0.7071,
    "titre": "Trilogie Mandalas",
