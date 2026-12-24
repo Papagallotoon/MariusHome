@@ -370,12 +370,13 @@
     "req-janvier-desencombrer-salon",
     "req-hiver-lit-douillet",
     "req-noel-sapin-petit-espace",
-    "req-hiver-fenetre-froid-rideau"
+    "req-hiver-fenetre-froid-rideau",
+    "req-hiver-entree-pratique"
   ],
-  "lastRunAt": "2026-12-24T12:01:08.463Z",
+  "lastRunAt": "2026-12-24T15:54:07.965Z",
   "dailyCounts": {
     "date": "2026-12-24",
-    "requete": 1,
+    "requete": 2,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
