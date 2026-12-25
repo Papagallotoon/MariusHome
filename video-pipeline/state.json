@@ -372,12 +372,13 @@
     "req-noel-sapin-petit-espace",
     "req-hiver-fenetre-froid-rideau",
     "req-hiver-entree-pratique",
-    "req-hiver-bougie-securite"
+    "req-hiver-bougie-securite",
+    "req-hiver-plaid-canape-plier"
   ],
-  "lastRunAt": "2026-12-24T20:46:30.740Z",
+  "lastRunAt": "2026-12-25T11:52:20.442Z",
   "dailyCounts": {
-    "date": "2026-12-24",
-    "requete": 3,
+    "date": "2026-12-25",
+    "requete": 1,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
