@@ -374,12 +374,13 @@
     "req-hiver-entree-pratique",
     "req-hiver-bougie-securite",
     "req-hiver-plaid-canape-plier",
-    "livre-vision-board-2027"
+    "livre-vision-board-2027",
+    "req-hiver-plantes-sans-lumiere"
   ],
-  "lastRunAt": "2026-12-25T15:57:44.124Z",
+  "lastRunAt": "2026-12-25T20:45:18.846Z",
   "dailyCounts": {
     "date": "2026-12-25",
-    "requete": 1,
+    "requete": 2,
     "livre": 1,
     "comparatif": 0,
     "audible": 0,
