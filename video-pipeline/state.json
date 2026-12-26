@@ -376,12 +376,13 @@
     "req-hiver-plaid-canape-plier",
     "livre-vision-board-2027",
     "req-hiver-plantes-sans-lumiere",
-    "req-nouvel-an-deco-soiree"
+    "req-nouvel-an-deco-soiree",
+    "req-hiver-cocooning-couleurs"
   ],
-  "lastRunAt": "2026-12-26T11:22:10.058Z",
+  "lastRunAt": "2026-12-26T15:11:50.619Z",
   "dailyCounts": {
     "date": "2026-12-26",
-    "requete": 1,
+    "requete": 2,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
