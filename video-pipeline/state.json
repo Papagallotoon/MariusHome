@@ -377,12 +377,13 @@
     "livre-vision-board-2027",
     "req-hiver-plantes-sans-lumiere",
     "req-nouvel-an-deco-soiree",
-    "req-hiver-cocooning-couleurs"
+    "req-hiver-cocooning-couleurs",
+    "req-hiver-coin-lecture"
   ],
-  "lastRunAt": "2026-12-26T15:11:50.619Z",
+  "lastRunAt": "2026-12-26T19:33:13.665Z",
   "dailyCounts": {
     "date": "2026-12-26",
-    "requete": 2,
+    "requete": 3,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
