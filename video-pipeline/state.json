@@ -378,16 +378,17 @@
     "req-hiver-plantes-sans-lumiere",
     "req-nouvel-an-deco-soiree",
     "req-hiver-cocooning-couleurs",
-    "req-hiver-coin-lecture"
+    "req-hiver-coin-lecture",
+    "solo-top-suspensions-luminaires-deco-2026-B0BPSSWW1N"
   ],
-  "lastRunAt": "2026-12-26T19:33:13.665Z",
+  "lastRunAt": "2026-12-26T22:40:26.068Z",
   "dailyCounts": {
     "date": "2026-12-26",
     "requete": 3,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
-    "solo": 0
+    "solo": 1
   },
-  "soloIndex": 166
+  "soloIndex": 167
 }
