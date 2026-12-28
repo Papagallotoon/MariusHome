@@ -383,12 +383,13 @@
     "req-hiver-salle-de-bain-spa",
     "req-janvier-soldes-deco",
     "req-janvier-chambre-zen",
-    "req-petit-salon-agrandir"
+    "req-petit-salon-agrandir",
+    "req-mur-vide-canape"
   ],
-  "lastRunAt": "2026-12-28T13:46:59.905Z",
+  "lastRunAt": "2026-12-28T19:23:11.012Z",
   "dailyCounts": {
     "date": "2026-12-28",
-    "requete": 1,
+    "requete": 2,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
