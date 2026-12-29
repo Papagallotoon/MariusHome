@@ -385,12 +385,13 @@
     "req-janvier-chambre-zen",
     "req-petit-salon-agrandir",
     "req-mur-vide-canape",
-    "req-tapis-sous-lit"
+    "req-tapis-sous-lit",
+    "req-etagere-deco-remplir"
   ],
-  "lastRunAt": "2026-12-29T00:16:30.107Z",
+  "lastRunAt": "2026-12-29T13:13:19.380Z",
   "dailyCounts": {
     "date": "2026-12-29",
-    "requete": 1,
+    "requete": 2,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
