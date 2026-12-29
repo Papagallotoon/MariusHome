@@ -386,12 +386,13 @@
     "req-petit-salon-agrandir",
     "req-mur-vide-canape",
     "req-tapis-sous-lit",
-    "req-etagere-deco-remplir"
+    "req-etagere-deco-remplir",
+    "req-coussins-associer-couleurs"
   ],
-  "lastRunAt": "2026-12-29T13:13:19.380Z",
+  "lastRunAt": "2026-12-29T16:45:15.265Z",
   "dailyCounts": {
     "date": "2026-12-29",
-    "requete": 2,
+    "requete": 3,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
