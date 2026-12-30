@@ -390,12 +390,13 @@
     "req-coussins-associer-couleurs",
     "solo-top-vases-deco-tendance-2026-B08MFBDCC3",
     "req-suspension-hauteur",
-    "req-robot-aspirateur-tapis"
+    "req-robot-aspirateur-tapis",
+    "req-aspirateur-balai-autonomie"
   ],
-  "lastRunAt": "2026-12-30T16:28:19.313Z",
+  "lastRunAt": "2026-12-30T21:32:16.420Z",
   "dailyCounts": {
     "date": "2026-12-30",
-    "requete": 2,
+    "requete": 3,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
