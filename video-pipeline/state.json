@@ -388,16 +388,17 @@
     "req-tapis-sous-lit",
     "req-etagere-deco-remplir",
     "req-coussins-associer-couleurs",
-    "solo-top-vases-deco-tendance-2026-B08MFBDCC3"
+    "solo-top-vases-deco-tendance-2026-B08MFBDCC3",
+    "req-suspension-hauteur"
   ],
-  "lastRunAt": "2026-12-29T21:54:24.479Z",
+  "lastRunAt": "2026-12-30T12:24:53.782Z",
   "dailyCounts": {
-    "date": "2026-12-29",
-    "requete": 3,
+    "date": "2026-12-30",
+    "requete": 1,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
-    "solo": 1
+    "solo": 0
   },
   "soloIndex": 168
 }
