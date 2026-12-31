@@ -393,12 +393,13 @@
     "req-robot-aspirateur-tapis",
     "req-aspirateur-balai-autonomie",
     "req-salon-boheme-chic",
-    "req-industriel-chaleureux"
+    "req-industriel-chaleureux",
+    "req-salle-de-bain-petite-rangement"
   ],
-  "lastRunAt": "2026-12-31T16:42:00.843Z",
+  "lastRunAt": "2026-12-31T21:29:36.508Z",
   "dailyCounts": {
     "date": "2026-12-31",
-    "requete": 2,
+    "requete": 3,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
