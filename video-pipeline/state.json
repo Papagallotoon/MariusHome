@@ -395,12 +395,13 @@
     "req-salon-boheme-chic",
     "req-industriel-chaleureux",
     "req-salle-de-bain-petite-rangement",
-    "req-vase-sans-fleurs"
+    "req-vase-sans-fleurs",
+    "req-chambre-ado-cosy"
   ],
-  "lastRunAt": "2027-01-01T13:18:10.695Z",
+  "lastRunAt": "2027-01-01T16:54:49.309Z",
   "dailyCounts": {
     "date": "2027-01-01",
-    "requete": 1,
+    "requete": 2,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
