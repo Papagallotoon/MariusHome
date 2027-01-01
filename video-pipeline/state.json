@@ -396,12 +396,13 @@
     "req-industriel-chaleureux",
     "req-salle-de-bain-petite-rangement",
     "req-vase-sans-fleurs",
-    "req-chambre-ado-cosy"
+    "req-chambre-ado-cosy",
+    "req-couloir-sombre"
   ],
-  "lastRunAt": "2027-01-01T16:54:49.309Z",
+  "lastRunAt": "2027-01-01T21:46:58.377Z",
   "dailyCounts": {
     "date": "2027-01-01",
-    "requete": 2,
+    "requete": 3,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
