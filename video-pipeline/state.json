@@ -398,12 +398,13 @@
     "req-vase-sans-fleurs",
     "req-chambre-ado-cosy",
     "req-couloir-sombre",
-    "req-diffuseur-batonnets-ou-electrique"
+    "req-diffuseur-batonnets-ou-electrique",
+    "req-cadres-photos-accrocher-hauteur"
   ],
-  "lastRunAt": "2027-01-02T11:51:03.406Z",
+  "lastRunAt": "2027-01-02T15:42:58.024Z",
   "dailyCounts": {
     "date": "2027-01-02",
-    "requete": 1,
+    "requete": 2,
     "livre": 0,
     "comparatif": 0,
     "audible": 0,
